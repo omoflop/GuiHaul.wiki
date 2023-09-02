@@ -34,7 +34,7 @@
 **Id**: `gui_texture`
 ```
 {
-  "alignment" = dev.omo.guihaul.util.GuiAlignment,
+  "alignment" = any of: none, top_left, top, top_right, left, center, right, bottom_left, bottom, bottom_right,
   "shiftForRecipeBook" = boolean,
   "width" = int,
   "height" = int,
