@@ -5,5 +5,5 @@
 
 **Supported Modifiers**:
 
-* [`builtin:slot`](../Gui-Modifiers#slot)
-* [`builtin:slot_range`](../Gui-Modifiers#slot_range)
+* [`builtin:slot`](../Gui-Modifiers#Slot)
+* [`builtin:slot_range`](../Gui-Modifiers#Slot-Range)
