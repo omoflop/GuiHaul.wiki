@@ -1,6 +1,8 @@
 # Builtin
 ## Slot
 
+**Description**: Modifies the properties of a specified slot
+
 **Id**: `builtin:slot`
 
 **Arguments**:
@@ -12,6 +14,8 @@
 * `int` x 
 * `int` y 
 ## Slot Range
+
+**Description**: Similar to [[Slot|Gui Modifiers#Slot]], but applies to a range of slots instead
 
 **Id**: `builtin:slot_range`
 
