@@ -1,5 +1,8 @@
+
 # Minecraft
 ## Inventory
+
+**Description**: The survival mode inventory screen
 
 **Id**: `minecraft:inventory`
 
