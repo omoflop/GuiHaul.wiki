@@ -24,8 +24,22 @@
 * `boolean` absolute 
 * `int` height 
 * `IntegerRange` range **(required)**
-* `int` spacing_x 
-* `int` spacing_y 
+* `int` width 
+* `int` x 
+* `int` y 
+## Recipe Book Button
+
+**Id**: `builtin:recipe_book_button`
+
+**Arguments**:
+
+* `boolean` absolute 
+* `int` height 
+* `int` hovered_v_offset 
+* `Identifier` texture 
+* `int` u 
+* `int` v 
+* `boolean` visible 
 * `int` width 
 * `int` x 
 * `int` y 
