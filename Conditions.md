@@ -1,8 +1,7 @@
-
 # Builtin
 ## Container Name
 
-**Description**: Checks for the current container's name. Also, not all containers have a name
+**Description**: Tests for the name of the opened container using regex. Not all screens have container names
 
 **Id**: `builtin:container_name`
 
@@ -11,7 +10,7 @@
 * `String` pattern **(required)**
 ## Mod Loaded
 
-**Description**: Checks to see if a specific mod is present
+**Description**: Tests whether a specified mod is loaded or not
 
 **Id**: `builtin:mod_loaded`
 
